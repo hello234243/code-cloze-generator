@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Виртуальные окружения
+.venv/
+venv/
+env/
+
+# Базы данных SQLite
+*.db
+*.sqlite3
+
+# Среды разработки
+.vscode/
+.idea/
+*.swp
+
+# Прочее
+.DS_Store
+.pytest_cache/
+.coverage
+htmlcov/
